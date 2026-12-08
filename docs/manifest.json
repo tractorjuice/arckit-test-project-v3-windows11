@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-17T10:08:52.696Z",
+  "generated": "2026-12-08T08:32:37.412Z",
   "repository": {
     "name": "arckit-test-project-v3-windows11"
   },
@@ -1519,6 +1519,78 @@
       "pack": "UK Finance Payments Overlay"
     },
     {
+      "path": "docs/guides/uk-food-allergens.md",
+      "title": "Food Safety: Allergen Information",
+      "category": "UK Food Safety Overlay",
+      "status": "community",
+      "section": "Overlay Packs",
+      "pack": "UK Food Safety Overlay"
+    },
+    {
+      "path": "docs/guides/uk-food-check.md",
+      "title": "Food Safety: Where Things Stand",
+      "category": "UK Food Safety Overlay",
+      "status": "community",
+      "section": "Overlay Packs",
+      "pack": "UK Food Safety Overlay"
+    },
+    {
+      "path": "docs/guides/uk-food-cleaning-schedule.md",
+      "title": "Food Safety: Cleaning Schedule",
+      "category": "UK Food Safety Overlay",
+      "status": "community",
+      "section": "Overlay Packs",
+      "pack": "UK Food Safety Overlay"
+    },
+    {
+      "path": "docs/guides/uk-food-own-methods.md",
+      "title": "Food Safety: Own Methods and Special Processes",
+      "category": "UK Food Safety Overlay",
+      "status": "community",
+      "section": "Overlay Packs",
+      "pack": "UK Food Safety Overlay"
+    },
+    {
+      "path": "docs/guides/uk-food-profile.md",
+      "title": "Food Safety: Business Profile",
+      "category": "UK Food Safety Overlay",
+      "status": "community",
+      "section": "Overlay Packs",
+      "pack": "UK Food Safety Overlay"
+    },
+    {
+      "path": "docs/guides/uk-food-record-sheets.md",
+      "title": "Food Safety: Diary and Record Sheets",
+      "category": "UK Food Safety Overlay",
+      "status": "community",
+      "section": "Overlay Packs",
+      "pack": "UK Food Safety Overlay"
+    },
+    {
+      "path": "docs/guides/uk-food-safe-methods.md",
+      "title": "Food Safety: Safe Methods",
+      "category": "UK Food Safety Overlay",
+      "status": "community",
+      "section": "Overlay Packs",
+      "pack": "UK Food Safety Overlay"
+    },
+    {
+      "path": "docs/guides/uk-food-sign-off.md",
+      "title": "Food Safety: Sign-off",
+      "category": "UK Food Safety Overlay",
+      "status": "community",
+      "section": "Overlay Packs",
+      "pack": "UK Food Safety Overlay"
+    },
+    {
+      "path": "docs/guides/uk-food-suppliers.md",
+      "title": "Food Safety: Suppliers and Contacts",
+      "category": "UK Food Safety Overlay",
+      "status": "community",
+      "section": "Overlay Packs",
+      "pack": "UK Food Safety Overlay"
+    },
+    {
       "path": "docs/guides/declaration.md",
       "title": "G-Cloud Supplier Declaration Guide",
       "category": "UK G-Cloud Supplier Overlay",
@@ -1905,6 +1977,8 @@
     "UAE Federal Overlay",
     "UK G-Cloud Supplier Overlay",
     "UK Finance Payments Overlay",
+    "UK Food Safety Overlay",
+    "UK Legacy IT Assessment Overlay",
     "UK NHS Clinical Safety Overlay",
     "USA Federal Civilian Overlay",
     "Community",
@@ -2103,6 +2177,18 @@
     "FSCTP": "Compliance",
     "NHSDTAC": "Compliance",
     "NHSMDR": "Compliance",
+    "FOODPROF": "Compliance",
+    "FOODXC": "Compliance",
+    "FOODCLN": "Compliance",
+    "FOODCHL": "Compliance",
+    "FOODCOOK": "Compliance",
+    "FOODMGT": "Compliance",
+    "FOODOWN": "Compliance",
+    "FOODCMP": "Compliance",
+    "FOODALG": "Compliance",
+    "FOODCS": "Compliance",
+    "FOODSUP": "Compliance",
+    "FOODREC": "Compliance",
     "MMOD": "Governance"
   },
   "globalPolicies": [
@@ -2793,7 +2879,7 @@
           "stale": true,
           "draft": true,
           "orphan": true,
-          "ageDays": 295
+          "ageDays": 316
         }
       },
       "ARC-001-BKLG-v1.0": {
@@ -3620,7 +3706,7 @@
           "stale": true,
           "draft": false,
           "orphan": false,
-          "ageDays": 295
+          "ageDays": 316
         }
       },
       "ARC-001-RISK-v1.0": {
@@ -3698,7 +3784,7 @@
           "stale": true,
           "draft": true,
           "orphan": true,
-          "ageDays": 297
+          "ageDays": 318
         }
       },
       "ARC-001-ROAD-v1.0": {
@@ -3889,7 +3975,7 @@
           "stale": true,
           "draft": true,
           "orphan": true,
-          "ageDays": 361
+          "ageDays": 382
         }
       },
       "ARC-001-RSCH-v1.0": {
@@ -4308,7 +4394,7 @@
           "stale": true,
           "draft": true,
           "orphan": true,
-          "ageDays": 297
+          "ageDays": 318
         }
       },
       "ARC-001-SOW-v1.0": {
@@ -4515,7 +4601,7 @@
           "stale": true,
           "draft": true,
           "orphan": false,
-          "ageDays": 297
+          "ageDays": 318
         }
       },
       "ARC-001-STORY-v1.0": {
@@ -4523,7 +4609,7 @@
         "project": "001-windows-11-migration-intune",
         "path": "projects/001-windows-11-migration-intune/ARC-001-STORY-v1.0.md",
         "title": "Project Story: Windows 11 Migration with Microsoft InTune",
-        "status": "PROPOSED (Pending ARB Approval)",
+        "status": "APPROVED",
         "severity": "LOW",
         "createdDate": "2025-11-04",
         "lastModified": "2026-01-24",
@@ -4697,7 +4783,7 @@
           "stale": true,
           "draft": false,
           "orphan": true,
-          "ageDays": 297
+          "ageDays": 318
         }
       },
       "ARC-001-TRAC-v1.0": {
@@ -4906,7 +4992,7 @@
           "stale": true,
           "draft": true,
           "orphan": true,
-          "ageDays": 361
+          "ageDays": 382
         }
       },
       "ARC-001-ADR-001-v1.0": {
@@ -5060,7 +5146,7 @@
           "stale": true,
           "draft": false,
           "orphan": true,
-          "ageDays": 370
+          "ageDays": 391
         }
       },
       "ARC-001-DIAG-001-v1.0": {
@@ -5505,7 +5591,7 @@
           "stale": true,
           "draft": true,
           "orphan": false,
-          "ageDays": 281
+          "ageDays": 302
         }
       },
       "ARC-001-HLDR-v1.0": {
@@ -5810,7 +5896,7 @@
           "stale": true,
           "draft": true,
           "orphan": true,
-          "ageDays": 292
+          "ageDays": 313
         }
       },
       "ARC-002-BKLG-v1.0": {
@@ -6153,7 +6239,7 @@
           "stale": true,
           "draft": true,
           "orphan": false,
-          "ageDays": 295
+          "ageDays": 316
         }
       },
       "ARC-002-RISK-v1.0": {
@@ -6213,7 +6299,7 @@
           "stale": true,
           "draft": true,
           "orphan": false,
-          "ageDays": 297
+          "ageDays": 318
         }
       },
       "ARC-002-RSCH-v1.0": {
@@ -6398,7 +6484,7 @@
           "stale": true,
           "draft": true,
           "orphan": true,
-          "ageDays": 297
+          "ageDays": 318
         }
       },
       "ARC-002-STKE-v1.0": {
@@ -6461,7 +6547,7 @@
           "stale": true,
           "draft": true,
           "orphan": false,
-          "ageDays": 297
+          "ageDays": 318
         }
       },
       "ARC-002-TRAC-v1.1": {
@@ -6545,7 +6631,7 @@
           "stale": true,
           "draft": true,
           "orphan": false,
-          "ageDays": 261
+          "ageDays": 282
         }
       },
       "ARC-002-ADR-001-v1.0": {
@@ -6825,7 +6911,7 @@
           "stale": true,
           "draft": true,
           "orphan": false,
-          "ageDays": 292
+          "ageDays": 313
         }
       },
       "ARC-003-BKLG-v1.0": {
@@ -6980,7 +7066,7 @@
           "stale": true,
           "draft": true,
           "orphan": true,
-          "ageDays": 295
+          "ageDays": 316
         }
       },
       "ARC-003-RISK-v1.0": {
@@ -7040,7 +7126,7 @@
           "stale": true,
           "draft": true,
           "orphan": true,
-          "ageDays": 297
+          "ageDays": 318
         }
       },
       "ARC-003-SOBC-v1.0": {
@@ -7101,7 +7187,7 @@
           "stale": true,
           "draft": true,
           "orphan": true,
-          "ageDays": 297
+          "ageDays": 318
         }
       },
       "ARC-003-SOW-v1.0": {
@@ -7188,7 +7274,7 @@
           "stale": true,
           "draft": true,
           "orphan": true,
-          "ageDays": 297
+          "ageDays": 318
         }
       },
       "ARC-003-TRAC-v1.0": {
@@ -7884,7 +7970,7 @@
           "stale": true,
           "draft": true,
           "orphan": true,
-          "ageDays": 378
+          "ageDays": 399
         }
       },
       "ARC-004-REQ-v1.0": {
@@ -7994,7 +8080,7 @@
           "stale": true,
           "draft": true,
           "orphan": true,
-          "ageDays": 295
+          "ageDays": 316
         }
       },
       "ARC-004-RISK-v1.0": {
@@ -8065,7 +8151,7 @@
           "stale": true,
           "draft": true,
           "orphan": false,
-          "ageDays": 297
+          "ageDays": 318
         }
       },
       "ARC-004-SOBC-v1.0": {
@@ -8126,7 +8212,7 @@
           "stale": true,
           "draft": true,
           "orphan": true,
-          "ageDays": 297
+          "ageDays": 318
         }
       },
       "ARC-004-STKE-v1.0": {
@@ -8209,7 +8295,7 @@
           "stale": true,
           "draft": true,
           "orphan": false,
-          "ageDays": 297
+          "ageDays": 318
         }
       },
       "ARC-004-ADR-001-v1.0": {
@@ -8705,7 +8791,7 @@
           "stale": true,
           "draft": true,
           "orphan": false,
-          "ageDays": 373
+          "ageDays": 394
         }
       },
       "ARC-005-PLAN-v1.0": {
@@ -8759,7 +8845,7 @@
           "stale": true,
           "draft": true,
           "orphan": false,
-          "ageDays": 375
+          "ageDays": 396
         }
       },
       "ARC-005-REQ-v1.0": {
@@ -8862,7 +8948,7 @@
           "stale": true,
           "draft": true,
           "orphan": false,
-          "ageDays": 295
+          "ageDays": 316
         }
       },
       "ARC-005-RISK-v1.0": {
@@ -8929,7 +9015,7 @@
           "stale": true,
           "draft": true,
           "orphan": false,
-          "ageDays": 297
+          "ageDays": 318
         }
       },
       "ARC-005-SOBC-v1.0": {
@@ -8990,7 +9076,7 @@
           "stale": true,
           "draft": true,
           "orphan": true,
-          "ageDays": 297
+          "ageDays": 318
         }
       },
       "ARC-005-STKE-v1.0": {
@@ -9072,7 +9158,7 @@
           "stale": true,
           "draft": true,
           "orphan": false,
-          "ageDays": 297
+          "ageDays": 318
         }
       },
       "ARC-005-ADR-001-v1.0": {
@@ -9245,7 +9331,7 @@
           "stale": true,
           "draft": true,
           "orphan": false,
-          "ageDays": 375
+          "ageDays": 396
         }
       },
       "ARC-005-DIAG-002-v1.0": {
@@ -9331,7 +9417,7 @@
           "stale": true,
           "draft": true,
           "orphan": false,
-          "ageDays": 375
+          "ageDays": 396
         }
       },
       "ARC-005-DIAG-003-v1.0": {
@@ -9532,7 +9618,7 @@
           "stale": true,
           "draft": true,
           "orphan": false,
-          "ageDays": 373
+          "ageDays": 394
         }
       },
       "ARC-006-REQ-v1.0": {
@@ -9657,7 +9743,7 @@
           "stale": true,
           "draft": true,
           "orphan": false,
-          "ageDays": 295
+          "ageDays": 316
         }
       },
       "ARC-006-RISK-v1.0": {
@@ -9727,7 +9813,7 @@
           "stale": true,
           "draft": true,
           "orphan": true,
-          "ageDays": 297
+          "ageDays": 318
         }
       },
       "ARC-006-SECD-MOD-v1.0": {
@@ -9773,7 +9859,7 @@
           "stale": true,
           "draft": true,
           "orphan": false,
-          "ageDays": 312
+          "ageDays": 333
         }
       },
       "ARC-006-STKE-v1.0": {
@@ -9840,7 +9926,7 @@
           "stale": true,
           "draft": true,
           "orphan": false,
-          "ageDays": 297
+          "ageDays": 318
         }
       },
       "ARC-007-REQ-v1.0": {
@@ -9946,7 +10032,7 @@
           "stale": true,
           "draft": true,
           "orphan": true,
-          "ageDays": 295
+          "ageDays": 316
         }
       },
       "ARC-007-RISK-v1.0": {
@@ -10006,7 +10092,7 @@
           "stale": true,
           "draft": true,
           "orphan": true,
-          "ageDays": 297
+          "ageDays": 318
         }
       },
       "ARC-007-SOBC-v1.0": {
@@ -10065,7 +10151,7 @@
           "stale": true,
           "draft": true,
           "orphan": true,
-          "ageDays": 297
+          "ageDays": 318
         }
       },
       "ARC-007-STKE-v1.0": {
@@ -10133,7 +10219,7 @@
           "stale": true,
           "draft": true,
           "orphan": true,
-          "ageDays": 297
+          "ageDays": 318
         }
       },
       "ARC-007-ADR-001-v1.0": {
@@ -10466,7 +10552,7 @@
     ]
   },
   "projectHealth": {
-    "baseline": "2026-11-17T10:08:52.696Z",
+    "baseline": "2026-12-08T08:32:37.413Z",
     "staleThresholdDays": 90,
     "essentialTypes": [
       {
